@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "662766761395",
+    "project_id": "edureg-ppdb",
+    "storage_bucket": "edureg-ppdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:662766761395:android:1fc356e31a3465f1e2c7c6",
+        "android_client_info": {
+          "package_name": "com.example.edureg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJSCzN5GX1D5dbxDp5UlFHiwDAofDeiug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
