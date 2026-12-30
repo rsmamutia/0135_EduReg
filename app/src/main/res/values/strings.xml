@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">EduReg PPDB</string>
+    <string name="back">Kembali</string>
+    <string name="home_title">EduReg PPDB Online</string>
+    <string name="auth_title">Akun EduReg</string>
+    <string name="siswa_title">Portal Calon Siswa</string>
+    <string name="entry_pendaftaran_title">Formulir Pendaftaran</string>
+    <string name="berkas_title">Unggah Berkas Persyaratan</string>
+    <string name="notifikasi_title">Notifikasi PPDB</string>
+    <string name="chatbot_title">Asisten EduReg</string>
+    <string name="admin_title">Dashboard Admin PPDB</string>
+    <string name="detail_pendaftar_title">Detail &amp; Verifikasi Pendaftar</string>
+    <string name="manajemen_admin_title">Pengaturan Super Admin</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="loading">Memuat data…</string>
+    <string name="required_field">* Wajib diisi sesuai dokumen resmi</string>
+</resources>
